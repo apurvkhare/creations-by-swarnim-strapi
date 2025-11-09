@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "candle_inventories",
+  "info": {
+    "singularName": "candle-inventory",
+    "pluralName": "candle-inventories",
+    "displayName": "Candle Inventory"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "Description": {
+      "type": "text"
+    },
+    "Price": {
+      "type": "decimal",
+      "required": true,
+      "unique": false,
+      "default": 0
+    },
+    "Images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Weight": {
+      "type": "decimal"
+    },
+    "Dimensions": {
+      "type": "string"
+    },
+    "Type": {
+      "type": "enumeration",
+      "required": true,
+      "default": "Candle",
+      "enum": [
+        "Candle",
+        "Concrete Art",
+        "Hamper",
+        "Home Decor"
+      ]
+    }
+  }
+}
